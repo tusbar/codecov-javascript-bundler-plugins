@@ -9,7 +9,8 @@ export interface Dependency {
 
 export type MetaFramework =
   | UnpluginContextMeta["framework"]
-  | "bundle-analyzer";
+  | "bundle-analyzer"
+  | "turbopack";
 
 export interface Asset {
   name: string;

@@ -30,6 +30,7 @@ const config = {
       "./packages/bundler-plugin-core/tsconfig.json",
       "./packages/astro-plugin/tsconfig.json",
       "./packages/nextjs-webpack-plugin/tsconfig.json",
+      "./packages/nextjs-turbopack-plugin/tsconfig.json",
       "./packages/nuxt-plugin/tsconfig.json",
       "./packages/remix-vite-plugin/tsconfig.json",
       "./packages/rollup-plugin/tsconfig.json",

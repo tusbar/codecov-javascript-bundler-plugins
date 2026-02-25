@@ -23,6 +23,8 @@ import {
   normalizePath,
   Output,
   red,
+  green,
+  cyan,
 } from "./utils";
 import {
   createSentryInstance,
@@ -58,6 +60,8 @@ export {
   normalizePath,
   Output,
   red,
+  green,
+  cyan,
   createSentryInstance,
   telemetryPlugin,
   safeFlushTelemetry,
